@@ -36,6 +36,10 @@
   font-size: 14px;
 }
 
+.nav-menu a:hover {
+  color: #6c3eb8;
+}
+
 /*SIGN IN/UP*/
 .nav-actions {
   gap: 15px;
@@ -631,7 +635,7 @@
   padding: 24px 0;
 
   display: flex;
-  justify-content: space-between;
+  justify-content: space-evenly;
   align-items: center;
 }
 
